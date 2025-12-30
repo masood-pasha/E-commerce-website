@@ -1,0 +1,18 @@
+.cartItems-format-main {
+  display: grid;
+  grid-template-columns: 80px 1fr 80px 80px 80px 40px;
+  gap: 10px;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .cartItems-format-main {
+    grid-template-columns: 60px 1fr 60px;
+  }
+
+  .cartItems-format-main p:nth-child(3),
+  .cartItems-format-main p:nth-child(4),
+  .cartItems-format-main p:nth-child(5) {
+    display: none;
+  }
+}
